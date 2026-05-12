@@ -1,0 +1,17 @@
+Checkpoint Recovery for Retrieval-Augmented Generation Agents
+M. Demo, C. Recovery
+
+Abstract
+This paper evaluates checkpoint recovery for RAG agents that combine retrieval, generation, memory updates, and trace logging. Controlled failures include retrieval exceptions, generation exceptions, and corrupted memory updates.
+
+Introduction
+RAG agents often run as multi-node workflows. A failure in one node can leave state inconsistent unless checkpointing and rollback are available. Recovery is especially important for long-term memory because corrupted memory cards can persist across later sessions.
+
+Methods
+The agent creates checkpoints before retrieval, before answer generation, and before memory updates. A rollback operation restores graph state from a selected checkpoint. Memory writes are committed only after successful answer generation and conflict checks.
+
+Evaluation
+Recovery success is measured by injecting retrieval failure, generation failure, and corrupted memory update scenarios. A scenario passes when state returns to the checkpoint, corrupted cards are absent, and trace logs mark the failure with a status and error type.
+
+Conclusion
+Checkpoint recovery should be a first-class metric for memory-enabled RAG systems.

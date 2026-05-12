@@ -1,0 +1,22 @@
+A Deterministic Fixture Paper for Retrieval Tests
+Jane Fixture, John Example
+
+Abstract
+This fixture paper studies deterministic retrieval for long-term memory research agents.
+It introduces a compact benchmark about graph checkpoints, trace replay, and paper review memory.
+
+1 Introduction
+Long-term memory research agents need reliable retrieval over paper chunks.
+This fixture includes the expected term neuro-symbolic retrieval so tests can verify top-k retrieval behavior.
+
+Methods
+The method uses deterministic chunking, section metadata, and repeatable embeddings.
+It stores paper_id, title, section, chunk_id, and source_url for every chunk.
+
+Results
+The retrieval result should contain neuro-symbolic retrieval and checkpoint rollback terms.
+The agent should also preserve paper memory cards across sessions.
+
+References
+[1] A. Researcher. Checkpoint Rollback for Research Agents.
+[2] B. Scientist. Trace Replay for Long-Term Memory Systems.

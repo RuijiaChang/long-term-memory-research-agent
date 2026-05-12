@@ -1,0 +1,17 @@
+Memory Compression for Multi-Session Literature Review
+S. Demo, P. Compact
+
+Abstract
+This paper studies compression of raw paper-review sessions into structured long-term memories. The goal is to reduce token cost while retaining claims, methods, limitations, and user preferences.
+
+Introduction
+Long-running literature review creates large transcripts. Reusing full transcripts as context is expensive and can distract the model. Structured memory cards offer a compact alternative.
+
+Methods
+Raw session tokens are summarized into paper memory cards and user research profile fields. Compression ratio is computed as compressed memory tokens divided by raw session tokens. Token reduction rate is one minus the compression ratio.
+
+Evaluation
+The benchmark reports examples such as raw 1200 tokens compressed to 180 tokens. It also estimates prompt-token savings when compressed memory replaces raw session context in follow-up sessions.
+
+Conclusion
+Memory compression metrics connect infrastructure quality to concrete latency and token-cost improvements.

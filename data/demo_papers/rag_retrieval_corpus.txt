@@ -1,0 +1,17 @@
+Corpus Construction for RAG Paper Benchmarks
+D. Demo, V. Corpus
+
+Abstract
+This paper describes a public AI paper corpus for RAG and agent evaluation. The corpus targets AI, LLM, agent, and retrieval-augmented generation papers and supports offline fixture tests plus a larger public arXiv ingestion command.
+
+Introduction
+Evaluation corpora should separate test fixtures from downloadable public data. Tests should stay offline and deterministic, while corpus ingestion should run as an explicit command.
+
+Methods
+The benchmark uses local demo papers for smoke evaluation and an optional public arXiv corpus for larger evaluation. Chunks preserve paper_id, title, section, chunk_id, and source_url metadata.
+
+Evaluation
+Corpus capacity metrics include paper_count, chunk_count, raw_token_count, average tokens per paper, and retrieved context tokens per query. Retrieval recall is measured at k equals three and five over benchmark tasks.
+
+Conclusion
+Clear separation between offline fixtures and public corpus ingestion keeps tests fast while preserving an evaluation path for larger research-agent benchmarks.

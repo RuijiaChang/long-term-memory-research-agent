@@ -1,0 +1,56 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: research
+      POSTGRES_PASSWORD: research
+      POSTGRES_DB: research
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U research -d research"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  app:
+    build: .
+    env_file:
+      - .env
+    environment:
+      POSTGRES_DSN: postgresql://research:research@postgres:5432/research
+      DATABASE_URL: postgresql://research:research@postgres:5432/research
+      REDIS_URL: redis://redis:6379/0
+      POSTGRES_HOST: postgres
+      REDIS_HOST: redis
+      CHROMA_PERSIST_DIRECTORY: /app/.chroma/papers
+      LANGGRAPH_CHECKPOINT_POSTGRES_DSN: postgresql://research:research@postgres:5432/research
+    volumes:
+      - chroma-data:/app/.chroma
+      - ./src:/app/src
+      - ./tests:/app/tests
+      - ./scripts:/app/scripts
+      - ./data:/app/data
+      - ./evaluation:/app/evaluation
+      - ./evaluation_results:/app/evaluation_results
+      - ./pyproject.toml:/app/pyproject.toml
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+volumes:
+  chroma-data:

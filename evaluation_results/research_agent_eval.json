@@ -1,0 +1,112 @@
+{
+  "checkpoint_recovery_success_rate": 1.0,
+  "corpus": {
+    "avg_tokens_per_paper": 20009.4,
+    "chunk_count": 8397,
+    "paper_count": 100,
+    "raw_token_count": 2000940,
+    "retrieved_context_tokens_per_query": 1041.53
+  },
+  "cross_session_information_retention_rate": 1.0,
+  "duplicate_memory_merge_success_rate": 1.0,
+  "evaluation_mode": "corpus",
+  "latency_and_token_cost": {
+    "completion_tokens": 3767,
+    "estimated_token_cost_reduction": 0.9462,
+    "p50_latency_ms": 25,
+    "p95_latency_ms": 28,
+    "prompt_tokens": 42456,
+    "prompt_tokens_after_memory_compression": 2412,
+    "prompt_tokens_before_memory_compression": 44853,
+    "total_tokens": 46223
+  },
+  "memory_card_extraction_success_rate": 1.0,
+  "memory_compression": {
+    "compressed_memory_tokens": 2412,
+    "raw_session_tokens": 44853,
+    "session_context_compression_ratio": 0.0538,
+    "token_reduction_rate": 0.9462,
+    "total_context_compression": "raw 44853 tokens -> compressed 2412 tokens"
+  },
+  "notes": [
+    "loaded benchmark tasks from evaluation/benchmark_tasks_corpus.jsonl"
+  ],
+  "resume_scale_ready": true,
+  "retrieval_quality": {
+    "comparison_table": [
+      {
+        "failed_task_count": 38,
+        "global_retrieval_recall_at_5": 0.05,
+        "p50_latency_ms": 2,
+        "p95_latency_ms": 3,
+        "paper_filtered_retrieval_recall_at_5": 0.925,
+        "retrieval_mode": "deterministic_embedding",
+        "retrieval_recall_at_3": 0.025,
+        "retrieval_recall_at_5": 0.05,
+        "retrieved_context_tokens_per_query": 1206.4
+      },
+      {
+        "failed_task_count": 4,
+        "global_retrieval_recall_at_5": 0.9,
+        "p50_latency_ms": 22,
+        "p95_latency_ms": 58,
+        "paper_filtered_retrieval_recall_at_5": 1.0,
+        "retrieval_mode": "keyword_bm25",
+        "retrieval_recall_at_3": 0.85,
+        "retrieval_recall_at_5": 0.9,
+        "retrieved_context_tokens_per_query": 940.98
+      },
+      {
+        "failed_task_count": 6,
+        "global_retrieval_recall_at_5": 0.85,
+        "p50_latency_ms": 25,
+        "p95_latency_ms": 28,
+        "paper_filtered_retrieval_recall_at_5": 1.0,
+        "retrieval_mode": "hybrid",
+        "retrieval_recall_at_3": 0.75,
+        "retrieval_recall_at_5": 0.85,
+        "retrieved_context_tokens_per_query": 1041.53
+      }
+    ],
+    "diagnostics": {
+      "corpus_paper_count": 100,
+      "expected_term_presence_rate": 1.0,
+      "paper_id_match_rate": 1.0,
+      "retrieval_candidate_count": 8397,
+      "task_count": 40,
+      "top_k_retrieved_paper_id_distribution": {
+        "1312.6114": 5,
+        "1406.2661": 4,
+        "1409.0473": 3,
+        "1508.04025": 4,
+        "1511.06434": 4,
+        "1606.08415": 4,
+        "1607.06450": 8,
+        "1705.03122": 4,
+        "1810.04805": 4,
+        "1901.02860": 8,
+        "1905.07129": 5,
+        "1906.08237": 5,
+        "1910.10683": 5,
+        "2006.16668": 3,
+        "2110.08207": 12,
+        "2204.14198": 5,
+        "2303.17760": 8,
+        "2303.18223": 13,
+        "2305.18290": 6,
+        "2308.10848": 4,
+        "2310.03025": 3,
+        "2310.11511": 5,
+        "2310.12931": 18,
+        "2312.06648": 4,
+        "2401.05459": 4
+      }
+    },
+    "primary_retrieval_mode": "hybrid"
+  },
+  "retrieval_recall_at_3": 0.75,
+  "retrieval_recall_at_5": 0.85,
+  "task_count": 40,
+  "trace_completeness_rate": 1.0,
+  "warnings": []
+}

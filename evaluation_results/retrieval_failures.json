@@ -1,0 +1,146 @@
+[
+  {
+    "expected_terms": [
+      "reverse",
+      "resulting",
+      "sequence"
+    ],
+    "paper_id": "1409.0473",
+    "question": "In the abstract section of Published as a conference paper at ICLR 2015, what does the AI paper say about reverse, resulting?",
+    "retrieved_chunk_ids": [
+      "2303.18223:introduction:255",
+      "2110.08207:references:166",
+      "2310.12931:abstract:15",
+      "2110.08207:references:182",
+      "2310.03025:references:40"
+    ],
+    "retrieved_text_snippets": [
+      "- trained on code. However, due to the complexity of knowl- edge reasoning tasks, the performance of current LLMs still lags behind human results on tasks such as commonsense reasoning [33, 56, 677]. As a common type of mistakes, LLMs might generate inaccurate intermediate steps, leading to a wrong final result. To add",
+      "s movie {{\"good or bad\"}}? Target Template: {{ answer_choices [label] }} Answer Choices Template: bad ||| good Input Template: {{text}} What is the sentiment expressed in this text? Target Template: {{ answer_choices [label] }} Answer Choices Template: negative ||| positive 172 Published as a conference paper at ICLR 2",
+      "l human-engineered rewards work well. For each final reward function obtained from each method, we run 5 independent PPO training runs and report the average of the maximum task metric values achieved from 10 policy checkpoints sampled at fixed intervals. In particular, the maximum is taken over the same number of chec",
+      "above : Target Template: {{summary}} Input Template: Article: {{document}} Summary: Target Template: {{summary}} Prompt from Brockman (2020) Input Template: {{document}} How would you rephrase that in a few words? Target Template: 199 Published as a conference paper at ICLR 2022 {{summary}} Prompt from Brockman (2020) ",
+      "lf under both \"The Most Vivid Nightmares\" and \"Dark Arts Official\". Question: Angelspit toured the United States with an American electronic music duo from Orlando, Florida, that formed in what year? LLaMA2-7b-32k Angelspit toured the United States with Blood on the Dance Floor in October 2011. LLaMA2-7b-32k-ret Angels"
+    ],
+    "task_id": "corpus-006"
+  },
+  {
+    "expected_terms": [
+      "vocabulary",
+      "assumption",
+      "problem"
+    ],
+    "paper_id": "1409.3215",
+    "question": "In the conclusion section of arXiv:1409.3215v3 [cs.CL] 14 Dec 2014, what does the AI paper say about vocabulary, assumption?",
+    "retrieved_chunk_ids": [
+      "2310.12931:abstract:21",
+      "1409.3215:front_matter:0",
+      "2310.12931:references:64",
+      "2305.10601:introduction:3",
+      "2310.11511:references:56"
+    ],
+    "retrieved_text_snippets": [
+      "ext reward improvement capability is largely independent of the quality of the base reward. Furthermore, the fact that EUREKA can significantly improve over human rewards even when they are highly sub-optimal hints towards an interesting hypothesis: human designers are generally knowledgeable about relevant state varia",
+      "arXiv:1409.3215v3 [cs.CL] 14 Dec 2014 Sequence to Sequence Learning with Neural Networks Ilya Sutskever Google ilyasu@google.com Oriol Vinyals Google vinyals@google.com Quoc V . Le Google qvl@google.com",
+      "s. The results are shown in Fig. 12. As shown, our experi- mental results provide strong evidence that EUREKA \u2019s improvement over baselines are statistically significant. 28 Published as a conference paper at ICLR 2024 Figure 11: E UREKA reward functions are more effective in aggregate under various evaluation metrics.",
+      "and thus might benefit from augmentation by a more deliberate \u201cSystem 2\u201d planning process that (1) maintains and explores diverse alternatives for current 37th Conference on Neural Information Processing Systems (NeurIPS 2023). arXiv:2305.10601v2 [cs.CL] 3 Dec 2023 G\u012e\u0154\u0169\u019c j\u0169\u019c\u0154\u0169\u019c G\u012e\u0154\u0169\u019c j\u0169\u019c\u0154\u0169\u019c \u02b1\u00ca\u02b2\u02e4Gj\u02b1\u00e6\u02b2\u02e4 \u0135\u00c9 G\u012e\u0154\u0169\u019c \u02e4j\u0169\u019c\u0154\u0169\u019c ",
+      "following answers may not be factually grounded, while those instruction-tuned models continue to generate plausible answers. 8https://github.com/facebookresearch/atlas 9https://programmablesearchengine.google.com/about/ 20 Preprint. C.2 H UMAN EVALUATION EXAMPLES Table 6 shows examples with human evaluations on S&P an"
+    ],
+    "task_id": "corpus-008"
+  },
+  {
+    "expected_terms": [
+      "introduce",
+      "algorithm",
+      "gradient"
+    ],
+    "paper_id": "1412.6980",
+    "question": "In the abstract section of Published as a conference paper at ICLR 2015, what does the AI paper say about introduce, algorithm?",
+    "retrieved_chunk_ids": [
+      "2308.11432:introduction:45",
+      "2110.08207:references:166",
+      "2310.03025:references:40",
+      "2110.08207:references:182",
+      "2303.18223:introduction:255"
+    ],
+    "retrieved_text_snippets": [
+      "nses to make them more consistent with social norms. In this process, the authors collect a large amount of agent social interaction data, which is then leveraged to fine-tune the LLMs. \u2022 Fine-tuning with Real-world Datasets. In ad- dition to building datasets based on human or LLM annotations, directly using real-worl",
+      "s movie {{\"good or bad\"}}? Target Template: {{ answer_choices [label] }} Answer Choices Template: bad ||| good Input Template: {{text}} What is the sentiment expressed in this text? Target Template: {{ answer_choices [label] }} Answer Choices Template: negative ||| positive 172 Published as a conference paper at ICLR 2",
+      "lf under both \"The Most Vivid Nightmares\" and \"Dark Arts Official\". Question: Angelspit toured the United States with an American electronic music duo from Orlando, Florida, that formed in what year? LLaMA2-7b-32k Angelspit toured the United States with Blood on the Dance Floor in October 2011. LLaMA2-7b-32k-ret Angels",
+      "above : Target Template: {{summary}} Input Template: Article: {{document}} Summary: Target Template: {{summary}} Prompt from Brockman (2020) Input Template: {{document}} How would you rephrase that in a few words? Target Template: 199 Published as a conference paper at ICLR 2022 {{summary}} Prompt from Brockman (2020) ",
+      "- trained on code. However, due to the complexity of knowl- edge reasoning tasks, the performance of current LLMs still lags behind human results on tasks such as commonsense reasoning [33, 56, 677]. As a common type of mistakes, LLMs might generate inaccurate intermediate steps, leading to a wrong final result. To add"
+    ],
+    "task_id": "corpus-009"
+  },
+  {
+    "expected_terms": [
+      "imension",
+      "gradients",
+      "iterations"
+    ],
+    "paper_id": "1412.6980",
+    "question": "In the abstract section of Published as a conference paper at ICLR 2015, what does the AI paper say about imension, gradients?",
+    "retrieved_chunk_ids": [
+      "1910.10683:experiments:116",
+      "2110.08207:references:166",
+      "2310.12931:abstract:15",
+      "2110.08207:references:182",
+      "2006.16668:introduction:9"
+    ],
+    "retrieved_text_snippets": [
+      "league on wednesday . red devils will be looking for just their second league away win in seven . louis van gaal\u2019s side currently sit two points clear of liverpool in fourth . D.15 SQuAD Original input: Question: What does increased oxygen concentrations in the patient\u2019s lungs displace? Context: Hyperbaric (high-pressu",
+      "s movie {{\"good or bad\"}}? Target Template: {{ answer_choices [label] }} Answer Choices Template: bad ||| good Input Template: {{text}} What is the sentiment expressed in this text? Target Template: {{ answer_choices [label] }} Answer Choices Template: negative ||| positive 172 Published as a conference paper at ICLR 2",
+      "l human-engineered rewards work well. For each final reward function obtained from each method, we run 5 independent PPO training runs and report the average of the maximum task metric values achieved from 10 policy checkpoints sampled at fixed intervals. In particular, the maximum is taken over the same number of chec",
+      "above : Target Template: {{summary}} Input Template: Article: {{document}} Summary: Target Template: {{summary}} Prompt from Brockman (2020) Input Template: {{document}} How would you rephrase that in a few words? Target Template: 199 Published as a conference paper at ICLR 2022 {{summary}} Prompt from Brockman (2020) ",
+      "number of devices being used. 2 Model 2.1 Sparse scaling of the Transformer architecture The Transformer [10] architecture has been widely used for natural language processing. It has become the de-facto standard for many sequence-to-sequence tasks, such as machine translation. Transformer makes use of two computationa"
+    ],
+    "task_id": "corpus-010"
+  },
+  {
+    "expected_terms": [
+      "capacity",
+      "network",
+      "information"
+    ],
+    "paper_id": "1701.06538",
+    "question": "In the abstract section of Under review as a conference paper at ICLR 2017, what does the AI paper say about capacity, network?",
+    "retrieved_chunk_ids": [
+      "2308.08155:introduction:7",
+      "2110.08207:references:166",
+      "2310.11511:references:66",
+      "2110.08207:references:163",
+      "2303.18223:introduction:255"
+    ],
+    "retrieved_text_snippets": [
+      "e playing, implicit state inference and progress making conditioned on conversation history, providing feedback, adapting from feedback, and coding. These capabilities can be combined in different ways via novel prompting techniques 4 to increase an agent\u2019s skill and autonomy. AutoGen also offers enhanced LLM inference",
+      "s movie {{\"good or bad\"}}? Target Template: {{ answer_choices [label] }} Answer Choices Template: bad ||| good Input Template: {{text}} What is the sentiment expressed in this text? Target Template: {{ answer_choices [label] }} Answer Choices Template: negative ||| positive 172 Published as a conference paper at ICLR 2",
+      "peror Con- stantine the Great made Sunday a day of rest from labor, stating: \u201cOn the venerable Day of the Sun let the magistrates and people residing in cities rest, and let all workshops be closed\u201d.[ ISSUP =Fully Supported ] [ Retrieve =Yes] <p>Reference [2]<p>[ ISREL =Relevant] The official adoption of Sunday as a da",
+      "emplate: {{answer_choices[label]}} Answer Choices Template: 166 Published as a conference paper at ICLR 2022 decrease ||| increase Input Template: Title: {{title}} Product review: {{content}} Would you say this review depicts the product in a {{answer_choices[1]}} or {{answer_choices[0]}} light? Target Template: {{answ",
+      "- trained on code. However, due to the complexity of knowl- edge reasoning tasks, the performance of current LLMs still lags behind human results on tasks such as commonsense reasoning [33, 56, 677]. As a common type of mistakes, LLMs might generate inaccurate intermediate steps, leading to a wrong final result. To add"
+    ],
+    "task_id": "corpus-023"
+  },
+  {
+    "expected_terms": [
+      "necessary",
+      "activations",
+      "forwards"
+    ],
+    "paper_id": "1701.06538",
+    "question": "In the abstract section of Under review as a conference paper at ICLR 2017, what does the AI paper say about necessary, activations?",
+    "retrieved_chunk_ids": [
+      "2308.10848:discussion:105",
+      "2110.08207:references:166",
+      "2310.11511:references:66",
+      "2110.08207:references:163",
+      "2308.10848:discussion:102"
+    ],
+    "retrieved_text_snippets": [
+      "Reviewers: : Include a session on company's vision, mission, and values on Day 1. Add hands-on coding session on Day 2 for practical exposure. Add a session on Day 3 for feedback and Q&A to address any concerns or queries the new hires might have. : [Agree] : [Agree] Iteration 1, Discussion Round 1 Reviewers: : Include",
+      "s movie {{\"good or bad\"}}? Target Template: {{ answer_choices [label] }} Answer Choices Template: bad ||| good Input Template: {{text}} What is the sentiment expressed in this text? Target Template: {{ answer_choices [label] }} Answer Choices Template: negative ||| positive 172 Published as a conference paper at ICLR 2",
+      "peror Con- stantine the Great made Sunday a day of rest from labor, stating: \u201cOn the venerable Day of the Sun let the magistrates and people residing in cities rest, and let all workshops be closed\u201d.[ ISSUP =Fully Supported ] [ Retrieve =Yes] <p>Reference [2]<p>[ ISREL =Relevant] The official adoption of Sunday as a da",
+      "emplate: {{answer_choices[label]}} Answer Choices Template: 166 Published as a conference paper at ICLR 2022 decrease ||| increase Input Template: Title: {{title}} Product review: {{content}} Would you say this review depicts the product in a {{answer_choices[1]}} or {{answer_choices[0]}} light? Target Template: {{answ",
+      "development. Day 3: Hands-on project to apply learned skills. Goal: Equip engineers with necessary knowledge and skills for effective contribution. Reviewers: : Include a session on troubleshooting and debugging LLM agent platforms on Day 2 for a comprehensive understanding. : Include team introductions and culture imm"
+    ],
+    "task_id": "corpus-024"
+  }
+]

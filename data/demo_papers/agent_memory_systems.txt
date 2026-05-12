@@ -1,0 +1,17 @@
+Agent Memory Systems for Long-Horizon Research Assistants
+R. Demo, A. Fixture
+
+Abstract
+This paper studies long-term memory infrastructure for research assistants that review AI papers across many sessions. The system combines short-term thread state, Redis-backed mid-term reading sessions, and persistent paper memory cards. The main evaluation target is whether the assistant can preserve user interests and paper insights across sessions without uncontrolled duplication.
+
+Introduction
+Research assistants for paper review need more than top-k retrieval. They must remember active papers, unresolved questions, preferences for summary style, and durable claims about prior papers. A memory architecture should make these records compact, auditable, and recoverable after failures.
+
+Methods
+The proposed architecture stores thread-local state in the graph, recent sessions in a recency-pruned cache, and long-term user and paper records in a durable store. Paper memory cards include claims, methods, results, limitations, open questions, and source identifiers. Conflicts are detected before overwriting non-empty long-term fields.
+
+Evaluation
+We evaluate cross-session retention by storing a user interest in Session A and asking a follow-up question from a different thread in Session B. Success requires retrieving the relevant memory and using it in the answer. Memory compression is measured by comparing raw session transcripts with structured memory-card tokens.
+
+Conclusion
+Long-term memory research agents should be evaluated on compression, retention, rollback behavior, and trace completeness in addition to retrieval recall.

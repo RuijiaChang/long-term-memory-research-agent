@@ -1,0 +1,17 @@
+Structured Trace Replay for Paper Review Agents
+T. Demo, L. Replay
+
+Abstract
+This paper presents structured trace replay for long-term memory agents. Trace events record node names, summaries, retrieved chunk identifiers, memory update identifiers, latency, status, and errors.
+
+Introduction
+Paper review agents need auditable execution histories. A readable timeline helps developers and users understand which chunks supported an answer and which memory cards changed.
+
+Methods
+Each graph node emits a compact trace event. The replay view orders events by timestamp and displays input summaries, output summaries, retrieved chunk ids, tool names, latency, and memory update ids. The trace avoids storing full secret-bearing prompts.
+
+Evaluation
+Trace completeness is measured as the share of expected nodes with node_name, input_summary, output_summary, status, latency_ms, and retrieved_chunk_ids fields populated when applicable.
+
+Conclusion
+Trace replay improves debuggability and makes memory updates accountable.
